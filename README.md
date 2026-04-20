@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am pursuing a Master of Science in Computer Science at UCD. I have experience in frontend development with Node.js and React, and backend development with Java Springboot and Python. I also have experience in developing predictive models and LLMs. My future goal would be to work as a software engineer and learn everything I can!
+I am pursuing a Master of Science in Computer Science at UCD. I have experience in frontend development in React.js, and backend development in Node.js, API libraries I am also comfortable with are Java Springboot, FastAPI, and Express.js. I also have experience in developing predictive models and LLMs. My future goal would be to work as a software engineer and learn everything I can!
 
 
 ## 🌐 Socials:
